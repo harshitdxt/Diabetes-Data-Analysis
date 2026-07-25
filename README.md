@@ -75,9 +75,3 @@ Through this project, I practiced:
 - Exploratory Data Analysis (EDA)
 - Data visualization
 - Correlation analysis
-
----
-
-## Author
-
-Harshit Dixit
