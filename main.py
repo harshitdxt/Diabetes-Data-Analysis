@@ -57,8 +57,7 @@ print(df.duplicated().sum())
 
 print("\nCategorical Feature Summary")
 
-categorical_columns = df.select_dtypes(include="object").columns
-
+categorical_columns = df.select_dtypes(include=["object", "string"]).columns
 for column in categorical_columns:
     print("\n" + "=" * 40)
     print(column)
